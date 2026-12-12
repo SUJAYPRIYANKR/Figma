@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:12/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -37,7 +37,6 @@ Select the specific frame while generating code using Anima plugin.
 ```
 Android Medium - 1
 
-```
 index.html
 
     <!DOCTYPE html>
@@ -167,9 +166,9 @@ style.css
   letter-spacing: 0;
   line-height: normal;
 }
-```
+
 Android Medium - 2
-```
+
 index.html
 
     <!DOCTYPE html>
@@ -415,9 +414,9 @@ style.css
   letter-spacing: 0;
   line-height: normal;
 }
-```
+
 Android Medium - 3
-```
+
 index.html
 
     <!DOCTYPE html>
@@ -500,7 +499,7 @@ style.css
   line-height: normal;
 }
 ```
-```
+
 ## OUTPUT:
 <img width="702" height="906" alt="image" src="https://github.com/user-attachments/assets/6858789f-92dd-4ea9-a702-4aafac044783" />  <img width="495" height="901" alt="image" src="https://github.com/user-attachments/assets/32da268f-42a1-4715-8d89-144effa121f5" />    <img width="508" height="836" alt="image" src="https://github.com/user-attachments/assets/5105fd5e-e8f7-4022-80d5-52add0150f86" />
 
