@@ -501,7 +501,7 @@ style.css
 ```
 
 ## OUTPUT:
-<img width="702" height="906" alt="image" src="https://github.com/user-attachments/assets/6858789f-92dd-4ea9-a702-4aafac044783" />  <img width="495" height="901" alt="image" src="https://github.com/user-attachments/assets/32da268f-42a1-4715-8d89-144effa121f5" />    <img width="508" height="836" alt="image" src="https://github.com/user-attachments/assets/5105fd5e-e8f7-4022-80d5-52add0150f86" />
+<img width="1043" height="640" alt="image" src="https://github.com/user-attachments/assets/13840572-d56d-4bb8-bb26-067c8efe0d35" />
 
 
 
